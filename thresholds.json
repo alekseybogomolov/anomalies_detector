@@ -1,0 +1,1360 @@
+{
+    "global_iqr_minute_thresholds": {
+        "granularity": "1min",
+        "seasonality_basis": "global_minute",
+        "lower_band": 36.97971820831299,
+        "upper_band": 89.23645496368408
+    },
+    "hourly_iqr_thresholds_by_days": [
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 0,
+            "hour": 0,
+            "lower_band": 57.448729515075684,
+            "upper_band": 71.87499141693115
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 0,
+            "hour": 1,
+            "lower_band": 61.90822982788086,
+            "upper_band": 73.86979293823242
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 0,
+            "hour": 2,
+            "lower_band": 63.78013610839844,
+            "upper_band": 76.77291870117188
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 0,
+            "hour": 3,
+            "lower_band": 65.74839878082275,
+            "upper_band": 78.18639469146729
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 0,
+            "hour": 4,
+            "lower_band": 68.03684139251709,
+            "upper_band": 78.16522121429443
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 0,
+            "hour": 5,
+            "lower_band": 68.56192016601562,
+            "upper_band": 77.6004638671875
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 0,
+            "hour": 6,
+            "lower_band": 68.23542404174805,
+            "upper_band": 80.47494125366211
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 0,
+            "hour": 7,
+            "lower_band": 66.71703433990479,
+            "upper_band": 79.12861728668213
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 0,
+            "hour": 8,
+            "lower_band": 64.62076950073242,
+            "upper_band": 79.50104904174805
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 0,
+            "hour": 9,
+            "lower_band": 63.22476577758789,
+            "upper_band": 77.66070938110352
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 0,
+            "hour": 10,
+            "lower_band": 61.94848823547363,
+            "upper_band": 73.38421821594238
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 0,
+            "hour": 11,
+            "lower_band": 57.068822383880615,
+            "upper_band": 73.81620168685913
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 0,
+            "hour": 12,
+            "lower_band": 55.263229846954346,
+            "upper_band": 69.45359468460083
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 0,
+            "hour": 13,
+            "lower_band": 53.246331214904785,
+            "upper_band": 67.67321872711182
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 0,
+            "hour": 14,
+            "lower_band": 51.669633865356445,
+            "upper_band": 63.60490608215332
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 0,
+            "hour": 15,
+            "lower_band": 50.18085861206055,
+            "upper_band": 61.69658279418945
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 0,
+            "hour": 16,
+            "lower_band": 49.661044120788574,
+            "upper_band": 60.98083019256592
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 0,
+            "hour": 17,
+            "lower_band": 48.60451412200928,
+            "upper_band": 60.9963903427124
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 0,
+            "hour": 18,
+            "lower_band": 49.1059136390686,
+            "upper_band": 58.87110757827759
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 0,
+            "hour": 19,
+            "lower_band": 49.08610153198242,
+            "upper_band": 59.97880935668945
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 0,
+            "hour": 20,
+            "lower_band": 50.56520318984985,
+            "upper_band": 60.331717014312744
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 0,
+            "hour": 21,
+            "lower_band": 51.45046043395996,
+            "upper_band": 65.09736442565918
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 0,
+            "hour": 22,
+            "lower_band": 54.164855003356934,
+            "upper_band": 65.26679134368896
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 0,
+            "hour": 23,
+            "lower_band": 56.090514183044434,
+            "upper_band": 68.64758968353271
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 1,
+            "hour": 0,
+            "lower_band": 58.88831567764282,
+            "upper_band": 69.88851022720337
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 1,
+            "hour": 1,
+            "lower_band": 60.159624099731445,
+            "upper_band": 73.35873603820801
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 1,
+            "hour": 2,
+            "lower_band": 62.40972423553467,
+            "upper_band": 75.7171049118042
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 1,
+            "hour": 3,
+            "lower_band": 65.65453243255615,
+            "upper_band": 75.74255275726318
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 1,
+            "hour": 4,
+            "lower_band": 66.48363590240479,
+            "upper_band": 78.34420871734619
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 1,
+            "hour": 5,
+            "lower_band": 66.9866943359375,
+            "upper_band": 78.58535766601562
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 1,
+            "hour": 6,
+            "lower_band": 66.20734024047852,
+            "upper_band": 79.92570877075195
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 1,
+            "hour": 7,
+            "lower_band": 66.95478630065918,
+            "upper_band": 76.45319938659668
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 1,
+            "hour": 8,
+            "lower_band": 65.72283458709717,
+            "upper_band": 77.46550273895264
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 1,
+            "hour": 9,
+            "lower_band": 64.34753894805908,
+            "upper_band": 74.49641132354736
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 1,
+            "hour": 10,
+            "lower_band": 61.018964767456055,
+            "upper_band": 72.18180656433105
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 1,
+            "hour": 11,
+            "lower_band": 56.87317609786987,
+            "upper_band": 71.27076292037964
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 1,
+            "hour": 12,
+            "lower_band": 55.60135269165039,
+            "upper_band": 67.82595443725586
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 1,
+            "hour": 13,
+            "lower_band": 53.40717935562134,
+            "upper_band": 64.55797052383423
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 1,
+            "hour": 14,
+            "lower_band": 49.87706184387207,
+            "upper_band": 64.02556037902832
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 1,
+            "hour": 15,
+            "lower_band": 50.84498357772827,
+            "upper_band": 61.112130641937256
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 1,
+            "hour": 16,
+            "lower_band": 48.75232219696045,
+            "upper_band": 59.7151517868042
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 1,
+            "hour": 17,
+            "lower_band": 48.06448936462402,
+            "upper_band": 58.10204887390137
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 1,
+            "hour": 18,
+            "lower_band": 47.128851890563965,
+            "upper_band": 58.7252721786499
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 1,
+            "hour": 19,
+            "lower_band": 46.22819948196411,
+            "upper_band": 61.802719593048096
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 1,
+            "hour": 20,
+            "lower_band": 48.24694299697876,
+            "upper_band": 62.37727212905884
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 1,
+            "hour": 21,
+            "lower_band": 50.42545795440674,
+            "upper_band": 63.50779438018799
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 1,
+            "hour": 22,
+            "lower_band": 53.21218204498291,
+            "upper_band": 66.48946475982666
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 1,
+            "hour": 23,
+            "lower_band": 55.02520036697388,
+            "upper_band": 68.75985383987427
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 2,
+            "hour": 0,
+            "lower_band": 58.11532258987427,
+            "upper_band": 69.35015153884888
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 2,
+            "hour": 1,
+            "lower_band": 59.15080547332764,
+            "upper_band": 72.8442792892456
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 2,
+            "hour": 2,
+            "lower_band": 62.09324836730957,
+            "upper_band": 75.55717658996582
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 2,
+            "hour": 3,
+            "lower_band": 64.68834781646729,
+            "upper_band": 74.63987827301025
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 2,
+            "hour": 4,
+            "lower_band": 64.40346240997314,
+            "upper_band": 77.97062397003174
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 2,
+            "hour": 5,
+            "lower_band": 66.72157955169678,
+            "upper_band": 78.29659938812256
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 2,
+            "hour": 6,
+            "lower_band": 66.73947048187256,
+            "upper_band": 77.66478633880615
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 2,
+            "hour": 7,
+            "lower_band": 65.80059242248535,
+            "upper_band": 77.60700416564941
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 2,
+            "hour": 8,
+            "lower_band": 62.86061954498291,
+            "upper_band": 77.38440036773682
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 2,
+            "hour": 9,
+            "lower_band": 63.57856464385986,
+            "upper_band": 73.79892444610596
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 2,
+            "hour": 10,
+            "lower_band": 59.85855579376221,
+            "upper_band": 73.29215717315674
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 2,
+            "hour": 11,
+            "lower_band": 58.984474658966064,
+            "upper_band": 69.14191102981567
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 2,
+            "hour": 12,
+            "lower_band": 55.634005546569824,
+            "upper_band": 66.83688640594482
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 2,
+            "hour": 13,
+            "lower_band": 51.84553813934326,
+            "upper_band": 65.5100736618042
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 2,
+            "hour": 14,
+            "lower_band": 50.177897930145264,
+            "upper_band": 63.732802867889404
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 2,
+            "hour": 15,
+            "lower_band": 47.98863410949707,
+            "upper_band": 61.79656410217285
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 2,
+            "hour": 16,
+            "lower_band": 47.10714149475098,
+            "upper_band": 60.50026893615723
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 2,
+            "hour": 17,
+            "lower_band": 47.887088775634766,
+            "upper_band": 58.772159576416016
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 2,
+            "hour": 18,
+            "lower_band": 47.66696882247925,
+            "upper_band": 58.23153257369995
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 2,
+            "hour": 19,
+            "lower_band": 49.177255153656006,
+            "upper_band": 56.88788366317749
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 2,
+            "hour": 20,
+            "lower_band": 48.479424476623535,
+            "upper_band": 61.47109317779541
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 2,
+            "hour": 21,
+            "lower_band": 50.861478328704834,
+            "upper_band": 62.026856899261475
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 2,
+            "hour": 22,
+            "lower_band": 54.2819242477417,
+            "upper_band": 64.63185405731201
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 2,
+            "hour": 23,
+            "lower_band": 53.3803973197937,
+            "upper_band": 68.94112348556519
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 3,
+            "hour": 0,
+            "lower_band": 57.290231704711914,
+            "upper_band": 70.15183448791504
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 3,
+            "hour": 1,
+            "lower_band": 60.035523414611816,
+            "upper_band": 71.6255578994751
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 3,
+            "hour": 2,
+            "lower_band": 62.50309753417969,
+            "upper_band": 73.60128784179688
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 3,
+            "hour": 3,
+            "lower_band": 65.27985000610352,
+            "upper_band": 74.95526504516602
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 3,
+            "hour": 4,
+            "lower_band": 66.02432346343994,
+            "upper_band": 77.5316858291626
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 3,
+            "hour": 5,
+            "lower_band": 65.80530071258545,
+            "upper_band": 77.6821699142456
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 3,
+            "hour": 6,
+            "lower_band": 66.27535915374756,
+            "upper_band": 76.95836544036865
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 3,
+            "hour": 7,
+            "lower_band": 65.8020076751709,
+            "upper_band": 78.26241111755371
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 3,
+            "hour": 8,
+            "lower_band": 63.181800842285156,
+            "upper_band": 76.95162200927734
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 3,
+            "hour": 9,
+            "lower_band": 62.68597984313965,
+            "upper_band": 73.95113182067871
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 3,
+            "hour": 10,
+            "lower_band": 59.63261032104492,
+            "upper_band": 71.74657821655273
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 3,
+            "hour": 11,
+            "lower_band": 58.89152717590332,
+            "upper_band": 67.86180305480957
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 3,
+            "hour": 12,
+            "lower_band": 54.63606023788452,
+            "upper_band": 69.43699789047241
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 3,
+            "hour": 13,
+            "lower_band": 51.92337131500244,
+            "upper_band": 66.05688571929932
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 3,
+            "hour": 14,
+            "lower_band": 50.60121250152588,
+            "upper_band": 61.72909641265869
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 3,
+            "hour": 15,
+            "lower_band": 48.398465633392334,
+            "upper_band": 61.068910121917725
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 3,
+            "hour": 16,
+            "lower_band": 45.422898292541504,
+            "upper_band": 60.22792148590088
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 3,
+            "hour": 17,
+            "lower_band": 46.31292724609375,
+            "upper_band": 58.39433288574219
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 3,
+            "hour": 18,
+            "lower_band": 45.829761028289795,
+            "upper_band": 60.57691144943237
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 3,
+            "hour": 19,
+            "lower_band": 46.898836612701416,
+            "upper_band": 59.40888071060181
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 3,
+            "hour": 20,
+            "lower_band": 48.98607873916626,
+            "upper_band": 59.53822946548462
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 3,
+            "hour": 21,
+            "lower_band": 51.02404975891113,
+            "upper_band": 61.895036697387695
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 3,
+            "hour": 22,
+            "lower_band": 52.97600173950195,
+            "upper_band": 64.64676284790039
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 3,
+            "hour": 23,
+            "lower_band": 54.33554744720459,
+            "upper_band": 66.88891506195068
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 4,
+            "hour": 0,
+            "lower_band": 55.717461585998535,
+            "upper_band": 70.57852268218994
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 4,
+            "hour": 1,
+            "lower_band": 59.42727756500244,
+            "upper_band": 71.7256555557251
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 4,
+            "hour": 2,
+            "lower_band": 62.806968688964844,
+            "upper_band": 72.89826202392578
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 4,
+            "hour": 3,
+            "lower_band": 64.66567707061768,
+            "upper_band": 74.42982959747314
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 4,
+            "hour": 4,
+            "lower_band": 67.0247392654419,
+            "upper_band": 75.6069917678833
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 4,
+            "hour": 5,
+            "lower_band": 63.788193702697754,
+            "upper_band": 78.88175296783447
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 4,
+            "hour": 6,
+            "lower_band": 65.4635534286499,
+            "upper_band": 77.64709377288818
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 4,
+            "hour": 7,
+            "lower_band": 64.4563684463501,
+            "upper_band": 78.73861789703369
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 4,
+            "hour": 8,
+            "lower_band": 63.77705955505371,
+            "upper_band": 76.43288230895996
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 4,
+            "hour": 9,
+            "lower_band": 62.481353759765625,
+            "upper_band": 72.46693420410156
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 4,
+            "hour": 10,
+            "lower_band": 61.24079895019531,
+            "upper_band": 71.63525390625
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 4,
+            "hour": 11,
+            "lower_band": 56.44153165817261,
+            "upper_band": 69.53845930099487
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 4,
+            "hour": 12,
+            "lower_band": 53.840304374694824,
+            "upper_band": 67.9207410812378
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 4,
+            "hour": 13,
+            "lower_band": 52.650405406951904,
+            "upper_band": 64.67187833786011
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 4,
+            "hour": 14,
+            "lower_band": 49.19585990905762,
+            "upper_band": 62.0496883392334
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 4,
+            "hour": 15,
+            "lower_band": 48.4553599357605,
+            "upper_band": 59.496387004852295
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 4,
+            "hour": 16,
+            "lower_band": 47.35301160812378,
+            "upper_band": 58.99264860153198
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 4,
+            "hour": 17,
+            "lower_band": 47.66261577606201,
+            "upper_band": 57.49109172821045
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 4,
+            "hour": 18,
+            "lower_band": 45.643088817596436,
+            "upper_band": 59.31436491012573
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 4,
+            "hour": 19,
+            "lower_band": 46.47169494628906,
+            "upper_band": 57.76971435546875
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 4,
+            "hour": 20,
+            "lower_band": 47.75444507598877,
+            "upper_band": 60.200154304504395
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 4,
+            "hour": 21,
+            "lower_band": 51.061028480529785,
+            "upper_band": 61.257073402404785
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 4,
+            "hour": 22,
+            "lower_band": 51.90342426300049,
+            "upper_band": 64.3839921951294
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 4,
+            "hour": 23,
+            "lower_band": 54.849534034729004,
+            "upper_band": 66.6963586807251
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 5,
+            "hour": 0,
+            "lower_band": 55.71462297439575,
+            "upper_band": 65.46502351760864
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 5,
+            "hour": 1,
+            "lower_band": 56.707003116607666,
+            "upper_band": 69.88831949234009
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 5,
+            "hour": 2,
+            "lower_band": 61.032423973083496,
+            "upper_band": 70.86145687103271
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 5,
+            "hour": 3,
+            "lower_band": 61.26063632965088,
+            "upper_band": 73.08095645904541
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 5,
+            "hour": 4,
+            "lower_band": 62.370704650878906,
+            "upper_band": 75.59577178955078
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 5,
+            "hour": 5,
+            "lower_band": 64.58805847167969,
+            "upper_band": 74.41075134277344
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 5,
+            "hour": 6,
+            "lower_band": 63.14103603363037,
+            "upper_band": 74.53188228607178
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 5,
+            "hour": 7,
+            "lower_band": 63.8082160949707,
+            "upper_band": 74.83911514282227
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 5,
+            "hour": 8,
+            "lower_band": 61.72282409667969,
+            "upper_band": 73.72201538085938
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 5,
+            "hour": 9,
+            "lower_band": 60.30609130859375,
+            "upper_band": 70.80865478515625
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 5,
+            "hour": 10,
+            "lower_band": 57.184064865112305,
+            "upper_band": 70.21630668640137
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 5,
+            "hour": 11,
+            "lower_band": 56.245858669281006,
+            "upper_band": 67.19077825546265
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 5,
+            "hour": 12,
+            "lower_band": 51.81376552581787,
+            "upper_band": 64.21203517913818
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 5,
+            "hour": 13,
+            "lower_band": 50.11459732055664,
+            "upper_band": 61.75681686401367
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 5,
+            "hour": 14,
+            "lower_band": 46.04100036621094,
+            "upper_band": 60.73516845703125
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 5,
+            "hour": 15,
+            "lower_band": 44.79030466079712,
+            "upper_band": 58.457911014556885
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 5,
+            "hour": 16,
+            "lower_band": 45.55308151245117,
+            "upper_band": 56.04499435424805
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 5,
+            "hour": 17,
+            "lower_band": 44.50239372253418,
+            "upper_band": 54.363569259643555
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 5,
+            "hour": 18,
+            "lower_band": 43.41004943847656,
+            "upper_band": 56.174842834472656
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 5,
+            "hour": 19,
+            "lower_band": 43.11072301864624,
+            "upper_band": 57.73396444320679
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 5,
+            "hour": 20,
+            "lower_band": 46.36282539367676,
+            "upper_band": 55.53485298156738
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 5,
+            "hour": 21,
+            "lower_band": 48.19426727294922,
+            "upper_band": 60.493408203125
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 5,
+            "hour": 22,
+            "lower_band": 49.09114360809326,
+            "upper_band": 61.683321952819824
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 5,
+            "hour": 23,
+            "lower_band": 53.33331251144409,
+            "upper_band": 62.78323698043823
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 6,
+            "hour": 0,
+            "lower_band": 52.226547718048096,
+            "upper_band": 66.88292360305786
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 6,
+            "hour": 1,
+            "lower_band": 56.37883234024048,
+            "upper_band": 68.86430215835571
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 6,
+            "hour": 2,
+            "lower_band": 57.3227596282959,
+            "upper_band": 71.54192161560059
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 6,
+            "hour": 3,
+            "lower_band": 58.83388900756836,
+            "upper_band": 73.83463668823242
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 6,
+            "hour": 4,
+            "lower_band": 61.57338047027588,
+            "upper_band": 73.80901432037354
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 6,
+            "hour": 5,
+            "lower_band": 62.85568141937256,
+            "upper_band": 74.54535579681396
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 6,
+            "hour": 6,
+            "lower_band": 62.6716833114624,
+            "upper_band": 73.96964931488037
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 6,
+            "hour": 7,
+            "lower_band": 61.866201400756836,
+            "upper_band": 72.64568138122559
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 6,
+            "hour": 8,
+            "lower_band": 59.85007667541504,
+            "upper_band": 71.09829139709473
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 6,
+            "hour": 9,
+            "lower_band": 58.35098171234131,
+            "upper_band": 69.56174373626709
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 6,
+            "hour": 10,
+            "lower_band": 56.69576692581177,
+            "upper_band": 68.73033952713013
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 6,
+            "hour": 11,
+            "lower_band": 54.299320697784424,
+            "upper_band": 64.19988298416138
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 6,
+            "hour": 12,
+            "lower_band": 51.2636775970459,
+            "upper_band": 62.97540092468262
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 6,
+            "hour": 13,
+            "lower_band": 49.594117164611816,
+            "upper_band": 59.639588356018066
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 6,
+            "hour": 14,
+            "lower_band": 47.9588303565979,
+            "upper_band": 58.0653862953186
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 6,
+            "hour": 15,
+            "lower_band": 45.12700653076172,
+            "upper_band": 55.427268981933594
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 6,
+            "hour": 16,
+            "lower_band": 42.067697048187256,
+            "upper_band": 56.347257137298584
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 6,
+            "hour": 17,
+            "lower_band": 43.78666877746582,
+            "upper_band": 53.13877296447754
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 6,
+            "hour": 18,
+            "lower_band": 43.62090492248535,
+            "upper_band": 53.42056465148926
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 6,
+            "hour": 19,
+            "lower_band": 42.557679176330566,
+            "upper_band": 55.832581520080566
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 6,
+            "hour": 20,
+            "lower_band": 45.858614921569824,
+            "upper_band": 56.53724956512451
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 6,
+            "hour": 21,
+            "lower_band": 44.60358762741089,
+            "upper_band": 59.210097789764404
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 6,
+            "hour": 22,
+            "lower_band": 50.01272392272949,
+            "upper_band": 59.76361656188965
+        },
+        {
+            "granularity": "1h",
+            "seasonality_basis": "hourly_thresholds_by_days",
+            "day_of_week": 6,
+            "hour": 23,
+            "lower_band": 50.11451005935669,
+            "upper_band": 63.443241596221924
+        }
+    ],
+    "global_diff_minute": {
+        "granularity": "1min",
+        "seasonality_basis": "global_diff",
+        "lower_band": "-",
+        "upper_band": "-"
+    }
+}

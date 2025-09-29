@@ -1,0 +1,6 @@
+pandas
+numpy
+ruptures
+scikit-learn
+statsmodels
+joblib
