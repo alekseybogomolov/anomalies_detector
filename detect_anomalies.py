@@ -2,7 +2,7 @@
 """
 Скрипт для детекции аномалий в данных утилизации RAM.
 Использует несколько методов: STL декомпозицию, Pelt change point detection,
-изоляционный лес и кастомные детекторы.
+Isolation Forest и кастомные детекторы.
 
 Принимает CSV файл и создает anomalies.csv с результатами.
 """
@@ -33,7 +33,7 @@ def preprocess_data(df: pd.DataFrame) -> pd.DataFrame:
     """
     df_clean = df.copy()
     
-    # Убеждаемся что timestamp в формате datetime
+   
     if 'timestamp' in df_clean.columns:
         df_clean['timestamp'] = pd.to_datetime(df_clean['timestamp'])
         df_clean.set_index('timestamp', inplace=True)
@@ -135,7 +135,7 @@ def detect_ram_anomalies(df_raw: pd.DataFrame, iso_model_path: str, stl_params_p
     hourly_level_shifts = z_score[z_score.abs() > N_STD]
     df['level_shift_anomaly'] = df.index.floor('H').isin(hourly_level_shifts.index)
    
-    # Pelt change points как long level shifts
+   
     df['long_level_shift'] = False
     if changepoints and len(changepoints) > 0:
         
@@ -149,8 +149,7 @@ def detect_ram_anomalies(df_raw: pd.DataFrame, iso_model_path: str, stl_params_p
                 cp_hours.append(cp_timestamp)
                 print(f"  Точка {i+1}: {cp_timestamp} (индекс: {hour_idx})")
         
-        # Маркируем интервалы между парами точек изменения
-        # Первая точка = старт аномалии, вторая точка = конец аномалии
+     
         for i in range(0, len(cp_hours) - 1, 2):
             if i + 1 < len(cp_hours):
                 start_time = cp_hours[i]
@@ -211,27 +210,15 @@ def detect_ram_anomalies(df_raw: pd.DataFrame, iso_model_path: str, stl_params_p
 
 
 def detect_pelt_changepoints(signal: np.ndarray, penalty: float = 4) -> List[int]:
-    """
-    Детектирует точки изменения используя алгоритм Pelt.
-    
-    Args:
-        signal: Временной ряд
-        penalty: Штраф за добавление точки изменения
-        
-    Returns:
-        Список индексов точек изменения
-    """
+   
     algo = rpt.Pelt(model='rbf').fit(signal)
     changepoints = algo.predict(pen=penalty)
-    return changepoints[:-1]  # Убираем последнюю точку (конец ряда)
+    return changepoints[:-1]  
 
 
 def apply_stl_pelt_processing(df_clean: pd.DataFrame) -> Tuple[np.ndarray, List[int], object]:
-    """
-    Применяет STL декомпозицию и Pelt change point detection как во вложении.
     
-    """
-    # Обработка сигнала как во вложении
+    
     signal = df_clean['ram_utils'].values
     signal = signal.reshape(-1, 60).mean(axis=1)  
     time_index = pd.date_range(start='2024-04-01', periods=len(signal), freq='H')
@@ -243,22 +230,14 @@ def apply_stl_pelt_processing(df_clean: pd.DataFrame) -> Tuple[np.ndarray, List[
     time_index = deseasonalized_signal.index
     signal_values = deseasonalized_signal.values
     
-    # Pelt change point detection
+   
     changepoints = detect_pelt_changepoints(signal_values, penalty=4)
     
     return signal_values, changepoints, decomposition
 
 
 def extract_anomaly_segments(df: pd.DataFrame) -> List[Dict]:
-    """
-    Извлекает сегменты аномалий из DataFrame.
     
-    Args:
-        df: DataFrame с детектированными аномалиями
-        
-    Returns:
-        Список словарей с сегментами аномалий
-    """
     anomaly_segments = []
     
     # Группируем последовательные аномалии
@@ -317,14 +296,6 @@ def segments_from_mask(df: pd.DataFrame, mask_col: str, type_name: str, weight: 
     Формирует список сегментов по одному индикатору, сохраняя даже пересекающиеся интервалы
     между разными типами. Сегментация выполняется только по непрерывным True-блокам mask_col.
 
-    Args:
-        df: DataFrame с индексом DatetimeIndex и бинарной колонкой mask_col
-        mask_col: имя колонки-бинарной маски (True/False)
-        type_name: название типа аномалии для вывода
-        weight: вес/severity для данного типа
-
-    Returns:
-        Список словарей сегментов: start_ts, end_ts, severity, type
     """
     segments: List[Dict] = []
     mask = df[mask_col].fillna(False)
